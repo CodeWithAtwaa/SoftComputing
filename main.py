@@ -10,17 +10,6 @@ Optimizers:
 
 The optimizer searches for log10(alpha), where alpha is Ridge's L2
 regularization strength. The validation RMSE is minimized.
-
-Run:
-    pip install -r requirements.txt
-    python main.py
-
-For a smoke test, temporarily use:
-    POP_SIZE = 10
-    EPOCHS = 5
-    N_RUNS = 2
-
-Restore the final settings before collecting report results.
 """
 
 from __future__ import annotations
@@ -53,7 +42,6 @@ from statsmodels.stats.multitest import multipletests
 # ---------------------------------------------------------------------------
 
 RANDOM_STATE = 42
-
 POP_SIZE = 10
 EPOCHS = 5
 N_RUNS = 2
