@@ -1,0 +1,11 @@
+algorithm_A,algorithm_B,wilcoxon_statistic,p_value,holm_adjusted_p,significant_after_holm
+CDO,EVO,0.0,1.0,1.0,False
+CDO,FLA,0.0,0.5,1.0,False
+CDO,RIME,0.0,0.5,1.0,False
+CDO,ESO,0.0,0.5,1.0,False
+EVO,FLA,0.0,0.5,1.0,False
+EVO,RIME,0.0,0.5,1.0,False
+EVO,ESO,0.0,0.5,1.0,False
+FLA,RIME,0.0,1.0,1.0,False
+FLA,ESO,0.0,1.0,1.0,False
+RIME,ESO,0.0,1.0,1.0,False
